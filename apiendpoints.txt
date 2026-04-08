@@ -1,0 +1,41 @@
+to get all employees->  http://localhost:8888/api/employees
+
+---------------------------------------------------------------------
+
+post request   ->  http://localhost:8888/api/employees
+
+post json  ->
+
+ {
+  "name": "Rohit Sharma",
+  "email": "rohit@gmail.com",
+  "department": "IT",
+  "salary": 75000
+}
+
+------------------------------------------------------------------
+
+
+Put request(Update)  ->  http://localhost:8888/api/employees/1
+
+put json->
+
+{
+  "name": "Rohit Updated",
+  "email": "rohit@gmail.com",
+  "department": "Finance",
+  "salary": 90000
+}
+
+-----------------------------------------------------------------
+
+delete request ->   http://localhost:8888/api/employees/1
+
+-----------------------------------------------------------------
+
+return second largest salary(http://localhost:8888) ->      http://localhost:8888/api/employees/second-largest-salary
+
+
+-----------------------------------------------------------------------
+
+
